@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jaideep Phatak - Executive Program Operating Systems</title>
-<meta name="description" content="Portfolio of original program command centers, delivery frameworks, and decision-support systems built by Jaideep Phatak to demonstrate structured program leadership, technical execution, and AI-enabled reporting.">
+<title>Jaideep Phatak | Project Manager at Donyati | Program Delivery and Governance</title>
+<meta name="description" content="Portfolio of Jaideep Phatak, Project Manager at Donyati, featuring original command centers, program governance frameworks and AI-enabled decision-support tools developed from global delivery experience.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none';">
 
 <!-- ==========================================================
@@ -179,7 +179,13 @@
     color:var(--amber); margin-bottom:8px;
   }
   .hero .subline + .subline{ margin-bottom:26px; color:var(--ink-soft); }
+  .hero-role{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:24px; }
+  .hero-role-text{ display:flex; flex-direction:column; gap:2px; }
+  .hero-role-title{ font-family:var(--sans); font-weight:700; font-size:15px; color:var(--ink); }
+  .hero-role-sub{ font-family:var(--sans); font-weight:400; font-size:13px; color:var(--ink-soft); }
   .hero-intro{ font-size:16.5px; color:var(--ink-soft); max-width:560px; margin-bottom:36px; }
+  .hero-intro p{ text-align:left; margin-bottom:14px; }
+  .hero-intro p:last-child{ margin-bottom:0; }
   .hero-actions{ display:flex; gap:14px; flex-wrap:wrap; }
 
   .hero-art{ position:relative; height:420px; }
@@ -224,6 +230,16 @@
     .builder-portrait{ order:-1; }
     .builder-portrait img{ max-width:300px; margin:0 auto; }
   }
+
+  /* ---------- Current Chapter ---------- */
+  .chapter-layout{ display:grid; grid-template-columns:.85fr 1.15fr; gap:56px; align-items:start; }
+  .chapter-head{ display:flex; flex-direction:column; gap:14px; }
+  .chapter-head h2{ margin:0; }
+  .chapter-meta{ font-family:var(--sans); font-size:14px; font-weight:600; color:var(--ink-soft); }
+  .chapter-meta-sub{ font-weight:400; font-size:13px; color:var(--ink-faint); }
+  .chapter-copy p{ font-size:15.5px; margin-bottom:14px; }
+  .chapter-copy p:last-child{ margin-bottom:0; }
+  @media (max-width: 880px){ .chapter-layout{ grid-template-columns:1fr; gap:24px; } }
 
   /* ---------- Scroll reveal (progressive enhancement; safe if JS unavailable) ---------- */
   .reveal{ transition:opacity .6s ease, transform .6s ease; }
@@ -382,6 +398,7 @@
   .focus-loc{ text-align:right; }
   .focus-loc .loc-label{ font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#7C90AC; margin-bottom:4px; }
   .focus-loc .loc-val{ font-family:var(--display); font-weight:700; font-size:20px; }
+  .focus-loc .loc-sub{ font-size:12.5px; color:var(--ink-faint); margin-top:4px; }
   @media (max-width: 700px){ .focus-loc{ text-align:left; } }
 
   /* ---------- Contact ---------- */
@@ -654,6 +671,10 @@
       <div class="snl-title">Overview</div>
       <div class="snl-desc">Executive portfolio introduction</div>
     </a>
+    <a href="#current-chapter" data-section="current-chapter">
+      <div class="snl-title">Current Chapter</div>
+      <div class="snl-desc">Role at Donyati and current focus</div>
+    </a>
     <a href="#command-centers" data-section="command-centers">
       <div class="snl-title">Command Centers</div>
       <div class="snl-desc">Interactive governance systems</div>
@@ -674,7 +695,7 @@
   <hr class="divider">
   <div class="side-nav-foot">
     <a class="btn btn-secondary" href="https://www.linkedin.com/in/jaideepphatak" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn btn-ghost" style="width:100%; justify-content:center;" href="./resume/Jaideep_Phatak_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    <a class="btn btn-ghost" style="width:100%; justify-content:center;" href="./resume/Jaideep_Phatak_Resume.pdf" target="_blank" rel="noopener" aria-label="Download Jaideep Phatak's resume">Download Resume</a>
     <hr class="divider" style="margin:6px 0 0;">
     <div class="side-nav-meta">Version 1.5<br>August 2026</div>
   </div>
@@ -703,11 +724,12 @@
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <a href="#top">Overview</a>
+    <a href="#current-chapter">Current Chapter</a>
     <a href="#command-centers">Command Centers</a>
     <a href="#ai-governance-toolkit">AI Toolkit</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
-    <a href="./resume/Jaideep_Phatak_Resume.pdf" target="_blank" rel="noopener">Download Resume ↗</a>
+    <a href="./resume/Jaideep_Phatak_Resume.pdf" target="_blank" rel="noopener" aria-label="Download Jaideep Phatak's resume">Download Resume ↗</a>
     <a href="https://www.linkedin.com/in/jaideepphatak" target="_blank" rel="noopener">LinkedIn ↗</a>
   </div>
 </header>
@@ -720,20 +742,31 @@
       <h1>Jaideep Phatak</h1>
       <div class="subline">Executive Program Operating Systems</div>
       <div class="subline">Governance You Can See.<br>Not Just Describe.</div>
-      <p class="hero-intro">
-        The systems on this site demonstrate how I approach complex program delivery: the structures,
-        review cadence, decision logic, and reporting discipline that keep cross-functional teams moving.
-        Across 10+ years in the industry, including more than 7 years leading engineering initiatives
-        across the USA, UAE, and India, I built these demonstrations to make my operating model
-        visible-not merely described.
-      </p>
+      <div class="hero-role">
+        <span class="live-badge">Current Role</span>
+        <div class="hero-role-text">
+          <span class="hero-role-title">Project Manager at Donyati</span>
+          <span class="hero-role-sub">Global Project Delivery | Oracle EPM Consulting</span>
+        </div>
+      </div>
+      <div class="hero-intro">
+        <p>
+          I am a Project Manager at Donyati, supporting global project delivery within the Oracle EPM
+          consulting environment. This portfolio demonstrates how I approach complex delivery through
+          structured governance, decision-focused reporting, risk visibility and accountable execution.
+        </p>
+        <p>
+          It brings together experience accumulated across more than 10 years in the industry, including
+          over seven years leading engineering and program initiatives across the USA, UAE and India.
+        </p>
+      </div>
       <div class="hero-actions">
         <a href="#command-centers" class="btn btn-primary">
           Explore Command Centers
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="./resume/Jaideep_Phatak_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">
-          Download Executive Resume
+        <a href="./resume/Jaideep_Phatak_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener" aria-label="Download Jaideep Phatak's resume">
+          Download Resume
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M7.5 11.5L12 16l4.5-4.5"/><path d="M5 19h14"/></svg>
         </a>
       </div>
@@ -819,6 +852,34 @@
       </p>
       <p class="builder-closing">
         The sections that follow show <span class="accent">that thinking in practice</span>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CURRENT CHAPTER ================= -->
+<section class="section section-alt" id="current-chapter">
+  <div class="wrap chapter-layout">
+    <div class="chapter-head">
+      <div class="eyebrow">Current Chapter</div>
+      <span class="live-badge" style="align-self:flex-start;">Current Role</span>
+      <h2>Project Manager, Donyati</h2>
+      <div class="chapter-meta">August 2026 &ndash; Present</div>
+      <div class="chapter-meta chapter-meta-sub">Pune, India &nbsp;|&nbsp; Remote Global Delivery</div>
+    </div>
+    <div class="chapter-copy">
+      <p>
+        I recently joined Donyati as a Project Manager, beginning a new chapter in enterprise
+        performance management consulting and global technology delivery.
+      </p>
+      <p>
+        My current focus is applying established project management principles across planning,
+        scope, financial oversight, RAID management, testing, stakeholder communication, cutover
+        and delivery governance within the Oracle EPM environment.
+      </p>
+      <p>
+        This represents an expansion of my domain experience rather than a departure from my core
+        approach: creating clarity, strengthening ownership and helping teams make timely decisions.
       </p>
     </div>
   </div>
@@ -1359,13 +1420,15 @@
   <div class="wrap about-layout">
     <div class="about-card">
       <div class="name">Jaideep Phatak</div>
-      <div class="role">Program Leadership | Delivery Systems | AI-Enabled Reporting</div>
+      <div class="role">Project Manager, Donyati | Program &amp; Delivery Governance</div>
       <dl>
-        <div><dt>Based In</dt><dd>Pune, India</dd></div>
+        <div><dt>Current Role</dt><dd>Project Manager, Donyati</dd></div>
+        <div><dt>Based In</dt><dd>Pune, India; supporting global delivery</dd></div>
         <div><dt>Experience</dt><dd>10+ years, 7+ in complex programs</dd></div>
         <div><dt>Education</dt><dd>M.S. Mechanical Engineering, Lamar University<br>B.E. Mechanical Engineering, Savitribai Phule Pune University</dd></div>
         <div><dt>Certifications</dt><dd>PMP® - PMI<br>AI for Project Management - LinkedIn Learning<br>Project Management with Microsoft Copilot - LinkedIn<br>Lean Six Sigma Green Belt - Udemy<br>Artificial Intelligence for Project Managers - LinkedIn</dd></div>
-        <div><dt>Domains</dt><dd>Automotive OEM &amp; Tier-1, Portfolio Governance</dd></div>
+        <div><dt>Current Domain</dt><dd>Oracle EPM Consulting &amp; Enterprise Technology Delivery</dd></div>
+        <div><dt>Previous Domain</dt><dd>Automotive, Engineering &amp; Product Development</dd></div>
       </dl>
     </div>
     <div class="about-copy">
@@ -1373,6 +1436,11 @@
       <p>
         A credential and experience summary - for the philosophy behind the work, see
         <a href="#meet-the-builder" style="color:var(--amber); font-weight:600;">Meet the Builder</a> above.
+      </p>
+      <p>
+        My expertise spans Oracle EPM Consulting, Automotive Engineering, Product Development and
+        Program Governance, reflecting more than 10 years across engineering-intensive and enterprise
+        technology delivery environments.
       </p>
       <div class="about-highlights-label">Highlights</div>
       <ul class="about-highlights">
@@ -1387,24 +1455,24 @@
   </div>
 </section>
 
-<!-- ================= OPEN TO ================= -->
+<!-- ================= CURRENT PROFESSIONAL FOCUS ================= -->
 <section class="focus-banner" id="current-focus">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Open To</div>
+      <div class="eyebrow">Current Professional Focus</div>
       <div class="focus-roles">
-        <span>Program Leadership</span>
-        <span>Technical Program Leadership</span>
-        <span>Portfolio Leadership</span>
-        <span>Engineering Program Management</span>
-        <span>Product Development</span>
-        <span>Manufacturing Transformation</span>
-        <span>AI-Enabled Delivery</span>
+        <span>Oracle EPM Project Delivery</span>
+        <span>Global Client Engagements</span>
+        <span>Program Governance</span>
+        <span>RAID and Risk Intelligence</span>
+        <span>AI-Augmented Project Management</span>
+        <span>Executive Reporting</span>
       </div>
     </div>
     <div class="focus-loc">
-      <div class="loc-label">Location</div>
-      <div class="loc-val">Pune, India</div>
+      <div class="loc-label">Current Role</div>
+      <div class="loc-val">Project Manager, Donyati</div>
+      <div class="loc-sub">Pune, India | Remote Global Delivery</div>
     </div>
   </div>
 </section>
@@ -1414,13 +1482,17 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Contact</div>
-      <h2>Let's talk about your next program.</h2>
+      <h2>Let's connect.</h2>
+      <p>
+        I welcome conversations around project delivery, program governance, Oracle EPM, automotive
+        transformation and practical applications of AI in project management.
+      </p>
     </div>
     <div class="contact-grid">
       <div class="contact-card">
-        <svg class="c-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-        <div class="c-label">WhatsApp</div>
-        <a class="c-val" href="https://wa.me/917276087697" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <svg class="c-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 1 1 4 0v4M12 13v4"/></svg>
+        <div class="c-label">LinkedIn</div>
+        <a class="c-val" href="https://www.linkedin.com/in/jaideepphatak" target="_blank" rel="noopener">linkedin.com/in/jaideepphatak</a>
       </div>
       <div class="contact-card">
         <svg class="c-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
@@ -1428,14 +1500,14 @@
         <a class="c-val" href="mailto:jaideepphatak16@gmail.com">Send an Email</a>
       </div>
       <div class="contact-card">
-        <svg class="c-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 1 1 4 0v4M12 13v4"/></svg>
-        <div class="c-label">LinkedIn</div>
-        <a class="c-val" href="https://www.linkedin.com/in/jaideepphatak" target="_blank" rel="noopener">linkedin.com/in/jaideepphatak</a>
+        <svg class="c-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <div class="c-label">WhatsApp</div>
+        <a class="c-val" href="https://wa.me/917276087697" target="_blank" rel="noopener">Chat on WhatsApp</a>
       </div>
       <div class="contact-card">
         <svg class="c-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
         <div class="c-label">Resume</div>
-        <a class="c-val" href="./resume/Jaideep_Phatak_Resume.pdf" target="_blank" rel="noopener">Download PDF</a>
+        <a class="c-val" href="./resume/Jaideep_Phatak_Resume.pdf" target="_blank" rel="noopener" aria-label="Download Jaideep Phatak's resume">Download PDF</a>
       </div>
     </div>
     <p class="contact-note">
