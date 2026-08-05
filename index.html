@@ -404,15 +404,21 @@
   @media (max-width: 700px){ .focus-loc{ text-align:left; } }
 
   /* ---------- Contact ---------- */
-  .contact-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
-  .contact-card{ background:var(--surface); padding:32px 28px; display:flex; flex-direction:column; gap:14px; }
-  .contact-card .c-icon{ width:34px; height:34px; color:var(--amber); }
-  .contact-card .c-label{ font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); }
-  .contact-card .c-val{ font-size:15px; font-weight:600; color:var(--ink); word-break:break-word; }
-  .contact-card a.c-val:hover{ color:var(--amber); }
-  @media (max-width: 780px){ .contact-grid{ grid-template-columns:1fr; } }
+.contact-grid {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line);}
+.contact-card {min-width: 0;background: var(--surface);padding: 32px 28px; display: flex; flex-direction: column; gap: 14px;}
+.contact-card .c-icon {  width: 34px;  height: 34px;  color: var(--amber);}
+.contact-card .c-label {  font-size: 11px;  letter-spacing: .1em;  text-transform: uppercase;  color: var(--ink-faint);}
+.contact-card .c-val {  font-size: 15px;  font-weight: 600;  color: var(--ink);  overflow-wrap: anywhere;}
+.contact-card a.c-val:hover {  color: var(--amber);}
+/* Tablet: two cards per row */
+@media (max-width: 1000px) {
+  .contact-grid {  grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
-  .contact-note{ font-size:12.5px; color:var(--ink-faint); margin-top:18px; line-height:1.6; }
+/* Mobile: one card per row */
+@media (max-width: 560px) {
+  .contact-grid { grid-template-columns: 1fr;  }
+}
 
   /* ---------- Footer ---------- */
   .site-footer{ background:var(--surface); color:var(--ink-soft); padding:48px 0 32px; border-top:1px solid var(--line); }
@@ -1442,7 +1448,8 @@
       <p>
         My expertise spans Automotive Engineering, Product Development and Program Governance,
         reflecting more than 10 years across engineering-intensive and enterprise technology 
-        delivery environments and now learning the ropes of Oracle EPM Consulting. 
+        delivery environments and now expanding that experience into Oracle EPM consulting and
+        enterprise technology delivery. 
       </p>
       <div class="about-highlights-label">Highlights</div>
       <ul class="about-highlights">
