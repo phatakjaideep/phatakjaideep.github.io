@@ -125,6 +125,7 @@ header.app-header{
   white-space:nowrap;
 }
 .toolkit-badge::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amber);flex:none;}
+.name-ai{color:var(--amber-bright);}
 .toolkit-badge.secondary{color:var(--text-dim);}
 .toolkit-badge.secondary::before{background:var(--text-faint);}
 .status-pill{
@@ -412,6 +413,7 @@ footer{padding:24px 0;color:var(--text-faint);font-size:12px;border-top:1px soli
 .footer-grid{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;}
 .footer-left{color:var(--text-faint);}
 .footer-left strong{color:var(--text-dim);font-weight:600;}
+.footer-mid{color:var(--text-faint);}
 .footer-right{color:var(--text-faint);white-space:nowrap;}
 @media(max-width:600px){
   .footer-grid{flex-direction:column;align-items:flex-start;text-align:left;}
@@ -959,7 +961,8 @@ footer a{color:var(--text-dim);}
 
 <footer>
   <div class="wrap footer-grid">
-    <div class="footer-left">Part of the <strong>Executive AI Toolkit</strong> &middot; Created by Jaideep Phatak</div>
+    <div class="footer-left">Part of the <strong>Executive AI Toolkit</strong> &middot; Created by J<span class="name-ai">ai</span>deep Phatak</div>
+    <div class="footer-mid">Browser-Based &middot; Private &middot; No External AI Connection</div>
     <div class="footer-right">Version 1.0 &middot; July 2026</div>
   </div>
 </footer>
